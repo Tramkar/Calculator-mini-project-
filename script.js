@@ -1,3 +1,5 @@
+const { useId } = require("react");
+
 // Wait until the page is fully loaded
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -54,5 +56,13 @@ let num1 = Number(parts[0]);
     // Show result
     display.textContent = "Result: " + result;
   });
+  //user input read in index?
+  //no looks like I need to ref index so i can get data from it or dose it do automaticaly?
+  useId (userInput)
 
 });
+// https://stackoverflow.com/questions/17433557/how-to-save-user-input-into-a-variable-in-html-and-javascript
+// link to look into 
+
+//https://www.w3schools.com/jsref/prop_win_sessionstorage.asp
+//talks about local storage 
